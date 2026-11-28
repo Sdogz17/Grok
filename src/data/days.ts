@@ -423,4 +423,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "hétong", meaning: "contract", example: { pinyin: "Wǒ míngtiān chūchāi, qù qiān hétong.", english: "I'm going on a business trip tomorrow to sign the contract." } },
     ],
   },
+  {
+    date: "2026-11-28",
+    count: 2,
+    summary: "Used méi cuò in 'Nǐ shuō de méi cuò' and qíshí in 'Zhège xiàngmù qíshí bù nán'.",
+    grammar: [],
+    words: [
+      { pinyin: "méi cuò", meaning: "correct, not bad", example: { pinyin: "Nǐ shuō de méi cuò.", english: "You're right." } },
+      { pinyin: "qíshí", meaning: "actually, to be honest", example: { pinyin: "Zhège xiàngmù qíshí bù nán.", english: "This project actually isn't hard." } },
+    ],
+  },
 ];
