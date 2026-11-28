@@ -425,12 +425,13 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-11-28",
-    count: 2,
-    summary: "Used méi cuò in 'Nǐ shuō de méi cuò' and qíshí in 'Zhège xiàngmù qíshí bù nán'.",
+    count: 3,
+    summary: "Used méi cuò in 'Nǐ shuō de méi cuò', qíshí in 'Zhège xiàngmù qíshí bù nán', and lǐjiě in 'Wǒ lǐjiě nǐ yìsi'.",
     grammar: [],
     words: [
       { pinyin: "méi cuò", meaning: "correct, not bad", example: { pinyin: "Nǐ shuō de méi cuò.", english: "You're right." } },
       { pinyin: "qíshí", meaning: "actually, to be honest", example: { pinyin: "Zhège xiàngmù qíshí bù nán.", english: "This project actually isn't hard." } },
+      { pinyin: "lǐjiě", meaning: "understand (someone's point)", example: { pinyin: "Wǒ lǐjiě nǐ yìsi.", english: "I understand what you mean." } },
     ],
   },
 ];
