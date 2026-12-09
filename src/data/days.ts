@@ -446,13 +446,14 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-09",
-    count: 3,
-    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de', bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou', and gōutōng in 'Don Draper bú tài huì gōutōng'.",
-    grammar: ["shì jiǎng … de = is about …"],
+    count: 4,
+    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de', bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou', gōutōng in 'Don Draper bú tài huì gōutōng', and shēngqì in 'Xiànzài Don Draper lǎopó zài shēng tā de qì'.",
+    grammar: ["shì jiǎng … de = is about …", "shēng A de qì = be mad at A"],
     words: [
       { pinyin: "jiǎng", meaning: "to be about, to talk about", example: { pinyin: "Mad Men shì jiǎng yíngxiāo de.", english: "Mad Men is about marketing." } },
       { pinyin: "bùfen", meaning: "part", example: { pinyin: "Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou.", english: "My favorite part is when they talk about marketing." } },
       { pinyin: "gōutōng", meaning: "to communicate", example: { pinyin: "Don Draper bú tài huì gōutōng.", english: "Don Draper isn't very good at communicating." } },
+      { pinyin: "shēngqì", meaning: "to get angry (shēng A de qì = be mad at A)", example: { pinyin: "Xiànzài Don Draper lǎopó zài shēng tā de qì.", english: "Right now Don Draper's wife is mad at him." } },
     ],
   },
 ];
