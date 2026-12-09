@@ -446,14 +446,16 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-09",
-    count: 4,
-    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de', bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou', gōutōng in 'Don Draper bú tài huì gōutōng', and shēngqì in 'Xiànzài Don Draper lǎopó zài shēng tā de qì'.",
-    grammar: ["shì jiǎng … de = is about …", "shēng A de qì = be mad at A"],
+    count: 6,
+    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de', bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou', gōutōng in 'Don Draper bú tài huì gōutōng', shēngqì in 'Xiànzài Don Draper lǎopó zài shēng tā de qì', and guānxīn plus gòu in 'Don Draper bú gòu guānxīn tā lǎopó'.",
+    grammar: ["shì jiǎng … de = is about …", "shēng A de qì = be mad at A", "gòu goes before the verb or adjective"],
     words: [
       { pinyin: "jiǎng", meaning: "to be about, to talk about", example: { pinyin: "Mad Men shì jiǎng yíngxiāo de.", english: "Mad Men is about marketing." } },
       { pinyin: "bùfen", meaning: "part", example: { pinyin: "Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou.", english: "My favorite part is when they talk about marketing." } },
       { pinyin: "gōutōng", meaning: "to communicate", example: { pinyin: "Don Draper bú tài huì gōutōng.", english: "Don Draper isn't very good at communicating." } },
       { pinyin: "shēngqì", meaning: "to get angry (shēng A de qì = be mad at A)", example: { pinyin: "Xiànzài Don Draper lǎopó zài shēng tā de qì.", english: "Right now Don Draper's wife is mad at him." } },
+      { pinyin: "guānxīn", meaning: "to care about, pay attention to someone (emotionally)", example: { pinyin: "Don Draper bú gòu guānxīn tā lǎopó.", english: "Don Draper doesn't care enough about his wife." } },
+      { pinyin: "gòu", meaning: "enough (goes before the verb or adjective)", example: { pinyin: "Don Draper bú gòu guānxīn tā lǎopó.", english: "Don Draper doesn't care enough about his wife." } },
     ],
   },
 ];
