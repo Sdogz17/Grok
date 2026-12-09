@@ -434,4 +434,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "lǐjiě", meaning: "understand (someone's point)", example: { pinyin: "Wǒ lǐjiě nǐ yìsi.", english: "I understand what you mean." } },
     ],
   },
+  {
+    date: "2026-12-04",
+    count: 2,
+    summary: "Used dònglì in 'Wǒ juéde dònglì cóng hěn duō dìfang lái' and cóng … lái in 'Wǒmen de kèhù cóng hěn duō dìfang lái'.",
+    grammar: ["cóng … lái = come from …, with the source in the middle"],
+    words: [
+      { pinyin: "dònglì", meaning: "motivation, drive", example: { pinyin: "Wǒ juéde dònglì cóng hěn duō dìfang lái.", english: "I feel motivation comes from lots of places." } },
+      { pinyin: "cóng … lái", meaning: "come from …, with the source in the middle", example: { pinyin: "Wǒmen de kèhù cóng hěn duō dìfang lái.", english: "Our clients come from many places." } },
+    ],
+  },
 ];
