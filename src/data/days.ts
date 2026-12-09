@@ -446,12 +446,13 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-09",
-    count: 2,
-    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de' and bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou'.",
+    count: 3,
+    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de', bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou', and gōutōng in 'Don Draper bú tài huì gōutōng'.",
     grammar: ["shì jiǎng … de = is about …"],
     words: [
       { pinyin: "jiǎng", meaning: "to be about, to talk about", example: { pinyin: "Mad Men shì jiǎng yíngxiāo de.", english: "Mad Men is about marketing." } },
       { pinyin: "bùfen", meaning: "part", example: { pinyin: "Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou.", english: "My favorite part is when they talk about marketing." } },
+      { pinyin: "gōutōng", meaning: "to communicate", example: { pinyin: "Don Draper bú tài huì gōutōng.", english: "Don Draper isn't very good at communicating." } },
     ],
   },
 ];
