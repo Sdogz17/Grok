@@ -444,4 +444,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "cóng … lái", meaning: "come from …, with the source in the middle", example: { pinyin: "Wǒmen de kèhù cóng hěn duō dìfang lái.", english: "Our clients come from many places." } },
     ],
   },
+  {
+    date: "2026-12-09",
+    count: 2,
+    summary: "Used jiǎng in 'Mad Men shì jiǎng yíngxiāo de' and bùfen in 'Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou'.",
+    grammar: ["shì jiǎng … de = is about …"],
+    words: [
+      { pinyin: "jiǎng", meaning: "to be about, to talk about", example: { pinyin: "Mad Men shì jiǎng yíngxiāo de.", english: "Mad Men is about marketing." } },
+      { pinyin: "bùfen", meaning: "part", example: { pinyin: "Wǒ zuì xǐhuan de bùfen shì tāmen jiǎng yíngxiāo de shíhou.", english: "My favorite part is when they talk about marketing." } },
+    ],
+  },
 ];
