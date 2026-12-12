@@ -477,11 +477,12 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-12",
-    count: 1,
-    summary: "Used piàn in 'Don Draper lǎopó fāxiàn tā piàn le tā'.",
-    grammar: ["piàn + person = lie to someone"],
+    count: 2,
+    summary: "Used piàn in 'Don Draper lǎopó fāxiàn tā piàn le tā' and jiēshòu in 'Wǒ jiēshòu bù liǎo tā chūguǐ'.",
+    grammar: ["piàn + person = lie to someone", "jiēshòu bù liǎo = can't accept, can't get past"],
     words: [
       { pinyin: "piàn", meaning: "to lie to, deceive (piàn + person)", example: { pinyin: "Don Draper lǎopó fāxiàn tā piàn le tā.", english: "Don Draper's wife found out he lied to her." } },
+      { pinyin: "jiēshòu", meaning: "to accept, get past (jiēshòu bù liǎo = can't accept / can't get past)", example: { pinyin: "Wǒ jiēshòu bù liǎo tā chūguǐ.", english: "I can't accept that he cheated." } },
     ],
   },
 ];
