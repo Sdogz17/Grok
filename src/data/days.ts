@@ -475,4 +475,13 @@ export const DAYS: StudyDay[] = [
       { pinyin: "yālì dà", meaning: "stressed (lit. pressure big); slang: yālì shān dà", example: { pinyin: "Zuìjìn wǒ lǎobǎn yālì hěn dà, suǒyǐ tā yìzhí hěn shēngqì.", english: "My boss has been really stressed lately, so he's always angry." } },
     ],
   },
+  {
+    date: "2026-12-12",
+    count: 1,
+    summary: "Used piàn in 'Don Draper lǎopó fāxiàn tā piàn le tā'.",
+    grammar: ["piàn + person = lie to someone"],
+    words: [
+      { pinyin: "piàn", meaning: "to lie to, deceive (piàn + person)", example: { pinyin: "Don Draper lǎopó fāxiàn tā piàn le tā.", english: "Don Draper's wife found out he lied to her." } },
+    ],
+  },
 ];
