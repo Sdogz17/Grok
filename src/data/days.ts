@@ -458,4 +458,13 @@ export const DAYS: StudyDay[] = [
       { pinyin: "gòu", meaning: "enough (goes before the verb or adjective)", example: { pinyin: "Don Draper bú gòu guānxīn tā lǎopó.", english: "Don Draper doesn't care enough about his wife." } },
     ],
   },
+  {
+    date: "2026-12-11",
+    count: 1,
+    summary: "Used yālì dà in 'Zuìjìn wǒ lǎobǎn yālì hěn dà, suǒyǐ tā yìzhí hěn shēngqì'.",
+    grammar: ["yālì dà = stressed (literally pressure big)", "slang: yālì shān dà"],
+    words: [
+      { pinyin: "yālì dà", meaning: "stressed (lit. pressure big); slang: yālì shān dà", example: { pinyin: "Zuìjìn wǒ lǎobǎn yālì hěn dà, suǒyǐ tā yìzhí hěn shēngqì.", english: "My boss has been really stressed lately, so he's always angry." } },
+    ],
+  },
 ];
