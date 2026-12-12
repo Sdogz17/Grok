@@ -1,4 +1,6 @@
-import { GOAL, type StudyDay } from "../data/days";
+import { GOAL, UNLOGGED_LEARNED_WORDS, WORD_GOAL, type StudyDay } from "../data/days";
+
+export { WORD_GOAL };
 
 export const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] as const;
 export const WEEKDAYS_LONG = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
@@ -72,6 +74,15 @@ export type StudyStats = {
   streak: number;
   latestMonth: string;
 };
+
+/** Unique pinyin across every day, plus UNLOGGED_LEARNED_WORDS. */
+export function learnedWords(days: readonly StudyDay[]): number {
+  const seen = new Set<string>();
+  for (const day of days) {
+    for (const word of day.words) seen.add(word.pinyin);
+  }
+  return seen.size + UNLOGGED_LEARNED_WORDS;
+}
 
 export function studyStats(days: readonly StudyDay[], now = new Date()): StudyStats {
   const sorted = [...days].sort((a, b) => a.date.localeCompare(b.date));

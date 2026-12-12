@@ -24,6 +24,14 @@ export type StudyDay = {
 
 export const GOAL = 10;
 
+/**
+ * Learned words that are not written in DAYS.
+ * Unique pinyin in this file is 188. The running total is 207.
+ */
+export const UNLOGGED_LEARNED_WORDS = 19;
+
+export const WORD_GOAL = 1000;
+
 export const DAYS: StudyDay[] = [
   {
     date: "2026-10-13",

@@ -154,6 +154,58 @@ ul {
   }
 }
 
+.goal {
+  margin-bottom: 28px;
+}
+
+.goal-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.goal-count {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.goal-count span {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.goal-pct {
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.goal-track {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--hover);
+}
+
+.goal-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--met-ink);
+}
+
+.goal-tick {
+  position: absolute;
+  top: -3px;
+  width: 1px;
+  height: 12px;
+  background: var(--line-strong);
+  transform: translateX(-50%);
+}
+
 .month-head {
   display: flex;
   flex-wrap: wrap;
