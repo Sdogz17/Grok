@@ -485,4 +485,13 @@ export const DAYS: StudyDay[] = [
       { pinyin: "jiēshòu", meaning: "to accept, get past (jiēshòu bù liǎo = can't accept / can't get past)", example: { pinyin: "Wǒ jiēshòu bù liǎo tā chūguǐ.", english: "I can't accept that he cheated." } },
     ],
   },
+  {
+    date: "2026-12-13",
+    count: 1,
+    summary: "Used dāngchū in 'Wǒ dāngchū xiǎng zuò guǎnggào, yīnwèi zhè ge jìnéng hěn zhíqián'.",
+    grammar: ["dāngchū = back then, at the start, originally"],
+    words: [
+      { pinyin: "dāngchū", meaning: "back then, at the start (originally)", example: { pinyin: "Wǒ dāngchū xiǎng zuò guǎnggào, yīnwèi zhè ge jìnéng hěn zhíqián.", english: "Back then I wanted to do advertising, because this skill is worth a lot of money." } },
+    ],
+  },
 ];
