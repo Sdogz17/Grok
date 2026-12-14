@@ -498,11 +498,15 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-14",
-    count: 1,
-    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo'.",
-    grammar: ["bǐjiào hǎo = casual it's better"],
+    count: 5,
+    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo', tǐng hǎo de in 'Nǐ tǐng hǎo de', and nà jiù hǎo, bāng máng, and rènshi in 'Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī'.",
+    grammar: ["bǐjiào hǎo = casual it's better", "tǐng hǎo de = pretty good", "nà jiù hǎo = glad to hear it, then that's good", "rènshi = know a person or company personally"],
     words: [
       { pinyin: "bǐjiào", meaning: "comparatively, rather (casual it's better in bǐjiào hǎo)", example: { pinyin: "Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo.", english: "When it comes to work, it's better to speak Chinese." } },
+      { pinyin: "tǐng hǎo de", meaning: "pretty good", example: { pinyin: "Nǐ tǐng hǎo de.", english: "You're doing pretty good." } },
+      { pinyin: "nà jiù hǎo", meaning: "glad to hear it, then that's good", example: { pinyin: "Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī.", english: "Glad to hear it. Want me to help? I know a lot of American companies." } },
+      { pinyin: "bāng máng", meaning: "to help out", example: { pinyin: "Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī.", english: "Glad to hear it. Want me to help? I know a lot of American companies." } },
+      { pinyin: "rènshi", meaning: "to know a person or company personally", example: { pinyin: "Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī.", english: "Glad to hear it. Want me to help? I know a lot of American companies." } },
     ],
   },
 ];
