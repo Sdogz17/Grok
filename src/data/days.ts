@@ -496,4 +496,13 @@ export const DAYS: StudyDay[] = [
       { pinyin: "bǐ", meaning: "compared to, than (A bǐ B + adj)", example: { pinyin: "Huì shuō Zhōngwén bǐ huì shuō Fǎyǔ gèng zhíqián.", english: "Being able to speak Chinese is worth more than being able to speak French." } },
     ],
   },
+  {
+    date: "2026-12-14",
+    count: 1,
+    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo'.",
+    grammar: ["bǐjiào hǎo = casual it's better"],
+    words: [
+      { pinyin: "bǐjiào", meaning: "comparatively, rather (casual it's better in bǐjiào hǎo)", example: { pinyin: "Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo.", english: "When it comes to work, it's better to speak Chinese." } },
+    ],
+  },
 ];
