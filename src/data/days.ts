@@ -487,12 +487,13 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-13",
-    count: 2,
-    summary: "Used dāngchū in 'Wǒ dāngchū xiǎng zuò guǎnggào, yīnwèi zhè ge jìnéng hěn zhíqián' and zhíqián in 'Huì shuō Zhōngwén hěn zhíqián'.",
-    grammar: ["dāngchū = back then, at the start, originally", "zhí + qián = worth money"],
+    count: 3,
+    summary: "Used dāngchū in 'Wǒ dāngchū xiǎng zuò guǎnggào, yīnwèi zhè ge jìnéng hěn zhíqián', zhíqián in 'Huì shuō Zhōngwén hěn zhíqián', and bǐ in 'Huì shuō Zhōngwén bǐ huì shuō Fǎyǔ gèng zhíqián'.",
+    grammar: ["dāngchū = back then, at the start, originally", "zhí + qián = worth money", "A bǐ B + adjective"],
     words: [
       { pinyin: "dāngchū", meaning: "back then, at the start (originally)", example: { pinyin: "Wǒ dāngchū xiǎng zuò guǎnggào, yīnwèi zhè ge jìnéng hěn zhíqián.", english: "Back then I wanted to do advertising, because this skill is worth a lot of money." } },
       { pinyin: "zhíqián", meaning: "valuable, worth money (zhí + qián)", example: { pinyin: "Huì shuō Zhōngwén hěn zhíqián.", english: "Being able to speak Chinese is worth a lot of money." } },
+      { pinyin: "bǐ", meaning: "compared to, than (A bǐ B + adj)", example: { pinyin: "Huì shuō Zhōngwén bǐ huì shuō Fǎyǔ gèng zhíqián.", english: "Being able to speak Chinese is worth more than being able to speak French." } },
     ],
   },
 ];
