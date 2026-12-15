@@ -498,8 +498,8 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-14",
-    count: 7,
-    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo', tǐng hǎo de in 'Nǐ tǐng hǎo de', nà jiù hǎo, bāng máng, and rènshi in 'Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī', guo in 'Wǒ zhǎo guo Měiguó kèhù', and yìbān in 'Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi'.",
+    count: 8,
+    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo', tǐng hǎo de in 'Nǐ tǐng hǎo de', nà jiù hǎo, bāng máng, and rènshi in 'Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī', guo in 'Wǒ zhǎo guo Měiguó kèhù', yìbān in 'Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi', and shuǐguǒ in 'Wǒ yě yào mǎi shuǐguǒ. Wǒ yào mǎi xiāngjiāo, cǎoméi hé lánméi'.",
     grammar: ["bǐjiào hǎo = casual it's better", "tǐng hǎo de = pretty good", "nà jiù hǎo = glad to hear it, then that's good", "rènshi = know a person or company personally", "verb + guo = have done before", "méi + verb + guo = never done", "yìbān = usually, normally; alone = so-so"],
     words: [
       { pinyin: "bǐjiào", meaning: "comparatively, rather (casual it's better in bǐjiào hǎo)", example: { pinyin: "Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo.", english: "When it comes to work, it's better to speak Chinese." } },
@@ -509,6 +509,7 @@ export const DAYS: StudyDay[] = [
       { pinyin: "rènshi", meaning: "to know a person or company personally", example: { pinyin: "Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī.", english: "Glad to hear it. Want me to help? I know a lot of American companies." } },
       { pinyin: "guo", meaning: "have done before (verb + guo; méi + verb + guo = never done)", example: { pinyin: "Wǒ zhǎo guo Měiguó kèhù.", english: "I've looked for American clients before." } },
       { pinyin: "yìbān", meaning: "usually, normally (alone = so-so)", example: { pinyin: "Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi.", english: "I usually message them on LinkedIn." } },
+      { pinyin: "shuǐguǒ", meaning: "fruit", example: { pinyin: "Wǒ yě yào mǎi shuǐguǒ. Wǒ yào mǎi xiāngjiāo, cǎoméi hé lánméi.", english: "I also want to buy fruit. I want to buy bananas, strawberries, and blueberries." } },
     ],
   },
 ];
