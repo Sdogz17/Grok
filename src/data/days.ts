@@ -504,10 +504,10 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-14",
-    count: 8,
-    totalSentences: 14,
-    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo', tǐng hǎo de in 'Nǐ tǐng hǎo de', nà jiù hǎo, bāng máng, and rènshi in 'Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī', guo in 'Wǒ zhǎo guo Měiguó kèhù', yìbān in 'Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi', and shuǐguǒ in 'Wǒ yě yào mǎi shuǐguǒ. Wǒ yào mǎi xiāngjiāo, cǎoméi hé lánméi'.",
-    grammar: ["bǐjiào hǎo = casual it's better", "tǐng hǎo de = pretty good", "nà jiù hǎo = glad to hear it, then that's good", "rènshi = know a person or company personally", "verb + guo = have done before", "méi + verb + guo = never done", "yìbān = usually, normally; alone = so-so"],
+    count: 11,
+    totalSentences: 16,
+    summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo', tǐng hǎo de in 'Nǐ tǐng hǎo de', nà jiù hǎo, bāng máng, and rènshi in 'Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī', guo in 'Wǒ zhǎo guo Měiguó kèhù', yìbān in 'Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi', shuǐguǒ in 'Wǒ yě yào mǎi shuǐguǒ. Wǒ yào mǎi xiāngjiāo, cǎoméi hé lánméi', and lánméi, měi cì, and yìdiǎn in 'Měi cì chī lánméi, wǒ dōu gěi wǒ lǎopó yìdiǎn'.",
+    grammar: ["bǐjiào hǎo = casual it's better", "tǐng hǎo de = pretty good", "nà jiù hǎo = glad to hear it, then that's good", "rènshi = know a person or company personally", "verb + guo = have done before", "méi + verb + guo = never done", "yìbān = usually, normally; alone = so-so", "měi cì … dōu + verb = every time"],
     words: [
       { pinyin: "bǐjiào", meaning: "comparatively, rather (casual it's better in bǐjiào hǎo)", example: { pinyin: "Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo.", english: "When it comes to work, it's better to speak Chinese." } },
       { pinyin: "tǐng hǎo de", meaning: "pretty good", example: { pinyin: "Nǐ tǐng hǎo de.", english: "You're doing pretty good." } },
@@ -517,6 +517,9 @@ export const DAYS: StudyDay[] = [
       { pinyin: "guo", meaning: "have done before (verb + guo; méi + verb + guo = never done)", example: { pinyin: "Wǒ zhǎo guo Měiguó kèhù.", english: "I've looked for American clients before." } },
       { pinyin: "yìbān", meaning: "usually, normally (alone = so-so)", example: { pinyin: "Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi.", english: "I usually message them on LinkedIn." } },
       { pinyin: "shuǐguǒ", meaning: "fruit", example: { pinyin: "Wǒ yě yào mǎi shuǐguǒ. Wǒ yào mǎi xiāngjiāo, cǎoméi hé lánméi.", english: "I also want to buy fruit. I want to buy bananas, strawberries, and blueberries." } },
+      { pinyin: "lánméi", meaning: "blueberry", example: { pinyin: "Měi cì chī lánméi, wǒ dōu gěi wǒ lǎopó yìdiǎn.", english: "Every time I eat blueberries, I give my wife some." } },
+      { pinyin: "měi cì", meaning: "every time (měi cì … dōu + verb)", example: { pinyin: "Měi cì chī lánméi, wǒ dōu gěi wǒ lǎopó yìdiǎn.", english: "Every time I eat blueberries, I give my wife some." } },
+      { pinyin: "yìdiǎn", meaning: "some, a little", example: { pinyin: "Měi cì chī lánméi, wǒ dōu gěi wǒ lǎopó yìdiǎn.", english: "Every time I eat blueberries, I give my wife some." } },
     ],
   },
 ];
