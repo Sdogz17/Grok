@@ -522,12 +522,13 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-15",
-    count: 1,
-    totalSentences: 3,
-    summary: "Grocery roleplay: dōu vs duō practice, strawberries",
-    grammar: [],
+    count: 2,
+    totalSentences: 8,
+    summary: "Grocery roleplay: dōu vs duō practice, strawberries. Also měi cì … dōu practice and jǐnzhāng.",
+    grammar: ["měi cì … dōu + verb = every time"],
     words: [
       { pinyin: "cǎoméi", meaning: "strawberry", example: { pinyin: "Costco yǒu hěn duō shuǐguǒ, bǐrú lánméi, cǎoméi.", english: "Costco has a lot of fruit, like blueberries and strawberries." } },
+      { pinyin: "jǐnzhāng", meaning: "nervous", example: { pinyin: "Měi cì wǒ gēn Zhōngguó de chuàngshǐrén liáo, wǒ dōu yǒudiǎn jǐnzhāng.", english: "Every time I talk to a Chinese founder, I get a little nervous." } },
     ],
   },
 ];
