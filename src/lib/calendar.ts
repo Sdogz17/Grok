@@ -1,4 +1,4 @@
-import { GOAL, UNLOGGED_LEARNED_WORDS, WORD_GOAL, type StudyDay } from "../data/days";
+import { GOAL, WORD_GOAL, type StudyDay } from "../data/days";
 
 export { WORD_GOAL };
 
@@ -87,13 +87,18 @@ export function sentencesMade(days: readonly StudyDay[], from = SENTENCE_TRACKIN
   return total;
 }
 
-/** Unique pinyin across every day, plus UNLOGGED_LEARNED_WORDS. */
-export function learnedWords(days: readonly StudyDay[]): number {
-  const seen = new Set<string>();
-  for (const day of days) {
-    for (const word of day.words) seen.add(word.pinyin);
+/** Unique pinyin first written on or after 12 December, not on an earlier day. */
+export function learnedWords(days: readonly StudyDay[], from = SENTENCE_TRACKING_START): number {
+  const earlier = new Set<string>();
+  const fresh = new Set<string>();
+  const sorted = [...days].sort((a, b) => a.date.localeCompare(b.date));
+  for (const day of sorted) {
+    for (const word of day.words) {
+      if (day.date < from) earlier.add(word.pinyin);
+      else if (!earlier.has(word.pinyin)) fresh.add(word.pinyin);
+    }
   }
-  return seen.size + UNLOGGED_LEARNED_WORDS;
+  return fresh.size;
 }
 
 export function studyStats(days: readonly StudyDay[], now = new Date()): StudyStats {

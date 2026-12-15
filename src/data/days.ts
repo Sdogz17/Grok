@@ -28,12 +28,6 @@ export type StudyDay = {
 
 export const GOAL = 10;
 
-/**
- * Learned words that are not written in DAYS.
- * Unique pinyin in this file is 188. The running total is 207.
- */
-export const UNLOGGED_LEARNED_WORDS = 19;
-
 export const WORD_GOAL = 1000;
 
 export const DAYS: StudyDay[] = [
@@ -524,6 +518,16 @@ export const DAYS: StudyDay[] = [
       { pinyin: "bǐrú", meaning: "for example, like", example: { pinyin: "Bù, wǒ lǎopó bú huì zuò Yìndù cài. Tā huì zuò yìdiǎn Zhōngguó cài, bǐrú jiǎozi.", english: "No, my wife can't cook Indian food. She can make some Chinese food, like dumplings." } },
       { pinyin: "cài", meaning: "food or dishes (country + cài = cuisine)", example: { pinyin: "Bù, wǒ lǎopó bú huì zuò Yìndù cài. Tā huì zuò yìdiǎn Zhōngguó cài, bǐrú jiǎozi.", english: "No, my wife can't cook Indian food. She can make some Chinese food, like dumplings." } },
       { pinyin: "bú pèi", meaning: "don't deserve it (pèi = deserve, be worthy of, match)", example: { pinyin: "Wǒ lǎopó gěi wǒ zuò le jiǎozi, wǒ bú pèi.", english: "My wife made me dumplings, I don't deserve it." } },
+    ],
+  },
+  {
+    date: "2026-12-15",
+    count: 1,
+    totalSentences: 3,
+    summary: "Grocery roleplay: dōu vs duō practice, strawberries",
+    grammar: [],
+    words: [
+      { pinyin: "cǎoméi", meaning: "strawberry", example: { pinyin: "Costco yǒu hěn duō shuǐguǒ, bǐrú lánméi, cǎoméi.", english: "Costco has a lot of fruit, like blueberries and strawberries." } },
     ],
   },
 ];
