@@ -8,6 +8,9 @@
  * grammar  Phrases and notes. Use [] when there are none.
  * words    Pinyin with tone marks, plus a short meaning. No Chinese characters.
  *          Optional example: { pinyin, english } for flashcards.
+ * totalSentences
+ *          Optional. Every Mandarin sentence built that day, roleplay
+ *          included. Separate from count.
  *
  * GOAL is the daily target. A day at or above it is green. A day from 1 up to
  * the target is ochre. A missing day is empty.
@@ -20,6 +23,7 @@ export type StudyDay = {
   summary: string;
   grammar: string[];
   words: Word[];
+  totalSentences?: number;
 };
 
 export const GOAL = 10;
@@ -478,6 +482,7 @@ export const DAYS: StudyDay[] = [
   {
     date: "2026-12-12",
     count: 2,
+    totalSentences: 4,
     summary: "Used piàn in 'Don Draper lǎopó fāxiàn tā piàn le tā' and jiēshòu in 'Wǒ jiēshòu bù liǎo tā chūguǐ'.",
     grammar: ["piàn + person = lie to someone", "jiēshòu bù liǎo = can't accept, can't get past"],
     words: [
@@ -488,6 +493,7 @@ export const DAYS: StudyDay[] = [
   {
     date: "2026-12-13",
     count: 3,
+    totalSentences: 3,
     summary: "Used dāngchū in 'Wǒ dāngchū xiǎng zuò guǎnggào, yīnwèi zhè ge jìnéng hěn zhíqián', zhíqián in 'Huì shuō Zhōngwén hěn zhíqián', and bǐ in 'Huì shuō Zhōngwén bǐ huì shuō Fǎyǔ gèng zhíqián'.",
     grammar: ["dāngchū = back then, at the start, originally", "zhí + qián = worth money", "A bǐ B + adjective"],
     words: [
@@ -499,6 +505,7 @@ export const DAYS: StudyDay[] = [
   {
     date: "2026-12-14",
     count: 8,
+    totalSentences: 14,
     summary: "Used bǐjiào in 'Gōngzuò de huà, huì shuō Zhōngwén bǐjiào hǎo', tǐng hǎo de in 'Nǐ tǐng hǎo de', nà jiù hǎo, bāng máng, and rènshi in 'Nà jiù hǎo. Nǐ yào wǒ bāng máng ma? Wǒ rènshi hěn duō Měiguó gōngsī', guo in 'Wǒ zhǎo guo Měiguó kèhù', yìbān in 'Wǒ yìbān zài LinkedIn shàng gěi tāmen fā xiāoxi', and shuǐguǒ in 'Wǒ yě yào mǎi shuǐguǒ. Wǒ yào mǎi xiāngjiāo, cǎoméi hé lánméi'.",
     grammar: ["bǐjiào hǎo = casual it's better", "tǐng hǎo de = pretty good", "nà jiù hǎo = glad to hear it, then that's good", "rènshi = know a person or company personally", "verb + guo = have done before", "méi + verb + guo = never done", "yìbān = usually, normally; alone = so-so"],
     words: [

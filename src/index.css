@@ -154,8 +154,42 @@ ul {
   }
 }
 
-.goal {
+.goal-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px 20px;
   margin-bottom: 28px;
+}
+
+.goal {
+  flex: 1 1 16rem;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.goal-sentences {
+  flex: 0 0 auto;
+  max-width: 11rem;
+}
+
+.goal-sentences-label {
+  margin-top: 2px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.goal-caption,
+.sentence-tally {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.sentence-tally {
+  margin-top: 8px;
 }
 
 .goal-head {

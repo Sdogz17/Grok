@@ -75,6 +75,18 @@ export type StudyStats = {
   latestMonth: string;
 };
 
+export const SENTENCE_TRACKING_START = "2026-12-12";
+
+/** Sentences built from SENTENCE_TRACKING_START on, including roleplay. */
+export function sentencesMade(days: readonly StudyDay[], from = SENTENCE_TRACKING_START): number {
+  let total = 0;
+  for (const day of days) {
+    if (day.date < from || typeof day.totalSentences !== "number") continue;
+    total += day.totalSentences;
+  }
+  return total;
+}
+
 /** Unique pinyin across every day, plus UNLOGGED_LEARNED_WORDS. */
 export function learnedWords(days: readonly StudyDay[]): number {
   const seen = new Set<string>();

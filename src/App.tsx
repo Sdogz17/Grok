@@ -18,6 +18,7 @@ import {
   monthSummaryText,
   shiftMonth,
   learnedWords,
+  sentencesMade,
   studyStats,
   todayIso,
   WORD_GOAL,
@@ -43,6 +44,7 @@ export default function App() {
   const stats = useMemo(() => studyStats(DAYS), []);
   const learned = useMemo(() => learnedWords(DAYS), []);
   const learnedPct = (learned / WORD_GOAL) * 100;
+  const sentenceTotal = useMemo(() => sentencesMade(DAYS), []);
   const today = useMemo(() => todayIso(), []);
   const [month, setMonth] = useState(stats.latestMonth);
   const [view, setView] = useState<"calendar" | "fresh" | "half" | "forgot" | "cards" | "settings">("calendar");
@@ -243,27 +245,36 @@ export default function App() {
           <SyncSettings />
         ) : (
           <>
-        <section className="goal" aria-label="Progress toward 1,000 words">
-          <div className="goal-head">
+        <div className="goal-row">
+          <section className="goal" aria-label="Progress toward 1,000 words">
+            <div className="goal-head">
+              <p className="goal-count">
+                <span>{learned.toLocaleString("en-US")}</span> / {WORD_GOAL.toLocaleString("en-US")} words
+              </p>
+              <p className="goal-pct">{learnedPct.toFixed(1)}%</p>
+            </div>
+            <div
+              className="goal-track"
+              role="progressbar"
+              aria-valuemin={0}
+              aria-valuemax={WORD_GOAL}
+              aria-valuenow={learned}
+              aria-valuetext={`${learned.toLocaleString("en-US")} of ${WORD_GOAL.toLocaleString("en-US")} words, ${learnedPct.toFixed(1)} percent`}
+            >
+              <span className="goal-fill" style={{ width: `${Math.min(100, learnedPct)}%` }} />
+              {[250, 500, 750].map((mark) => (
+                <span key={mark} className="goal-tick" style={{ left: `${(mark / WORD_GOAL) * 100}%` }} />
+              ))}
+            </div>
+          </section>
+          <section className="goal-sentences" aria-label="Sentences made">
             <p className="goal-count">
-              <span>{learned.toLocaleString("en-US")}</span> / {WORD_GOAL.toLocaleString("en-US")} words
+              <span>{sentenceTotal.toLocaleString("en-US")}</span>
             </p>
-            <p className="goal-pct">{learnedPct.toFixed(1)}%</p>
-          </div>
-          <div
-            className="goal-track"
-            role="progressbar"
-            aria-valuemin={0}
-            aria-valuemax={WORD_GOAL}
-            aria-valuenow={learned}
-            aria-valuetext={`${learned.toLocaleString("en-US")} of ${WORD_GOAL.toLocaleString("en-US")} words, ${learnedPct.toFixed(1)} percent`}
-          >
-            <span className="goal-fill" style={{ width: `${Math.min(100, learnedPct)}%` }} />
-            {[250, 500, 750].map((mark) => (
-              <span key={mark} className="goal-tick" style={{ left: `${(mark / WORD_GOAL) * 100}%` }} />
-            ))}
-          </div>
-        </section>
+            <p className="goal-sentences-label">Sentences made</p>
+            <p className="goal-caption">Since Dec 12, including roleplay</p>
+          </section>
+        </div>
         <div className="month-head">
           <div>
             <h1 className="month-title">
@@ -407,6 +418,13 @@ export default function App() {
                   </span>
                   <span className="tally-of">of {GOAL} words</span>
                 </div>
+                {selectedDay && typeof selectedDay.totalSentences === "number" ? (
+                  <p className="sentence-tally">
+                    {selectedDay.totalSentences === 1
+                      ? "1 sentence made that day"
+                      : `${selectedDay.totalSentences} sentences made that day`}
+                  </p>
+                ) : null}
                 {selectedDay ? (
                   <>
                     <p className="summary">{selectedDay.summary}</p>
