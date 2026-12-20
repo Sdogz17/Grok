@@ -533,15 +533,16 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-20",
-    count: 4,
-    totalSentences: 6,
-    summary: "Picture-description practice: learned huà, hòumiàn, kàn qǐlái, and xiàyǔ while describing a rainy coffee shop scene.",
-    grammar: ["shuō huà = to talk", "hòumiàn = behind, in the back", "kàn qǐlái = looks, seems", "xiàyǔ = to rain"],
+    count: 5,
+    totalSentences: 8,
+    summary: "Picture-description practice: learned huà, hòumiàn, kàn qǐlái, xiàyǔ, and diànnǎo while describing a rainy coffee shop scene.",
+    grammar: ["shuō huà = to talk", "hòumiàn = behind, in the back", "kàn qǐlái = looks, seems", "xiàyǔ = to rain", "diànnǎo = computer"],
     words: [
       { pinyin: "huà", meaning: "words, speech (shuō huà = to talk)", example: { pinyin: "Tāmen zài shuō huà.", english: "They are talking." } },
       { pinyin: "hòumiàn", meaning: "behind, in the back", example: { pinyin: "Tāmen hòumiàn yǒu yí ge jiāolǜ de rén.", english: "Behind them there's an anxious person." } },
       { pinyin: "kàn qǐlái", meaning: "looks, seems", example: { pinyin: "Kàn qǐlái hěn lěng.", english: "It looks really cold." } },
       { pinyin: "xiàyǔ", meaning: "to rain", example: { pinyin: "Kāfēidiàn wàimiàn zài xiàyǔ.", english: "It's raining outside the coffee shop." } },
+      { pinyin: "diànnǎo", meaning: "computer", example: { pinyin: "Nà ge jiāolǜ de rén zài yòng diànnǎo gōngzuò.", english: "That anxious guy is working on his computer." } },
     ],
   },
 ];
