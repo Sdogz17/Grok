@@ -533,10 +533,10 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-20",
-    count: 9,
-    totalSentences: 11,
-    summary: "Picture-description practice: learned huà, hòumiàn, kàn qǐlái, xiàyǔ, diànnǎo, gǒu, zhī, hái, and zhèli across coffee shop and restaurant scenes.",
-    grammar: ["shuō huà = to talk", "hòumiàn = behind, in the back", "kàn qǐlái = looks, seems", "xiàyǔ = to rain", "diànnǎo = computer", "yì zhī gǒu = one dog", "hái = also, and also", "zhèli = here"],
+    count: 10,
+    totalSentences: 14,
+    summary: "Picture-description practice: learned huà, hòumiàn, kàn qǐlái, xiàyǔ, diànnǎo, gǒu, zhī, hái, zhèli, and qínglǚ across coffee shop and restaurant scenes.",
+    grammar: ["shuō huà = to talk", "hòumiàn = behind, in the back", "kàn qǐlái = looks, seems", "xiàyǔ = to rain", "diànnǎo = computer", "yì zhī gǒu = one dog", "hái = also, and also", "zhèli = here", "qínglǚ = couple"],
     words: [
       { pinyin: "huà", meaning: "words, speech (shuō huà = to talk)", example: { pinyin: "Tāmen zài shuō huà.", english: "They are talking." } },
       { pinyin: "hòumiàn", meaning: "behind, in the back", example: { pinyin: "Tāmen hòumiàn yǒu yí ge jiāolǜ de rén.", english: "Behind them there's an anxious person." } },
@@ -547,6 +547,7 @@ export const DAYS: StudyDay[] = [
       { pinyin: "zhī", meaning: "measure word for animals (e.g. yì zhī gǒu)", example: { pinyin: "Tā hái yǒu yì bēi kāfēi hé yì zhī gǒu.", english: "He also has a cup of coffee and a dog." } },
       { pinyin: "hái", meaning: "also, and also", example: { pinyin: "Tā hái yǒu yì bēi kāfēi hé yì zhī gǒu.", english: "He also has a cup of coffee and a dog." } },
       { pinyin: "zhèli", meaning: "here", example: { pinyin: "Zhèli yǒu liǎng ge rén.", english: "There are two people here." } },
+      { pinyin: "qínglǚ", meaning: "couple (dating/romantic partners)", example: { pinyin: "Tāmen kàn qǐlái shì qínglǚ.", english: "They look like a couple." } },
     ],
   },
 ];
