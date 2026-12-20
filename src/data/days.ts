@@ -533,12 +533,13 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-20",
-    count: 1,
-    totalSentences: 2,
-    summary: "Picture-description practice: learned huà (words, speech) and used shuō huà in a coffee shop scene.",
-    grammar: ["shuō huà = to talk"],
+    count: 2,
+    totalSentences: 3,
+    summary: "Picture-description practice: learned huà (words, speech) and hòumiàn (behind) while describing a coffee shop scene.",
+    grammar: ["shuō huà = to talk", "hòumiàn = behind, in the back"],
     words: [
       { pinyin: "huà", meaning: "words, speech (shuō huà = to talk)", example: { pinyin: "Tāmen zài shuō huà.", english: "They are talking." } },
+      { pinyin: "hòumiàn", meaning: "behind, in the back", example: { pinyin: "Tāmen hòumiàn yǒu yí ge jiāolǜ de rén.", english: "Behind them there's an anxious person." } },
     ],
   },
 ];
