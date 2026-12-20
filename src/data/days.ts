@@ -531,4 +531,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "jǐnzhāng", meaning: "nervous", example: { pinyin: "Měi cì wǒ gēn Zhōngguó de chuàngshǐrén liáo, wǒ dōu yǒudiǎn jǐnzhāng.", english: "Every time I talk to a Chinese founder, I get a little nervous." } },
     ],
   },
+  {
+    date: "2026-12-20",
+    count: 1,
+    totalSentences: 2,
+    summary: "Picture-description practice: learned huà (words, speech) and used shuō huà in a coffee shop scene.",
+    grammar: ["shuō huà = to talk"],
+    words: [
+      { pinyin: "huà", meaning: "words, speech (shuō huà = to talk)", example: { pinyin: "Tāmen zài shuō huà.", english: "They are talking." } },
+    ],
+  },
 ];
