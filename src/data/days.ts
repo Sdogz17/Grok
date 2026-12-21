@@ -553,13 +553,17 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-21",
-    count: 2,
-    totalSentences: 3,
-    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.",
-    grammar: ["yì wǎn miàn = a bowl of noodles"],
+    count: 6,
+    totalSentences: 5,
+    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.",
+    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings"],
     words: [
       { pinyin: "wǎn", meaning: "bowl (measure word, e.g. yì wǎn miàn)", example: { pinyin: "Wǒ yào yì wǎn miàn.", english: "I want a bowl of noodles." } },
       { pinyin: "miàn", meaning: "noodles", example: { pinyin: "Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.", english: "I like noodles, but this is too much." } },
+      { pinyin: "zhuōzi", meaning: "table / desk (e.g. zhuōzi shàng)", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
+      { pinyin: "chá", meaning: "tea", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
+      { pinyin: "fèn", meaning: "order / portion (measure word, e.g. yí fèn jiǎozi)", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
+      { pinyin: "cù", meaning: "vinegar", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
     ],
   },
 ];
