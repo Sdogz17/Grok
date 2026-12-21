@@ -553,10 +553,10 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-21",
-    count: 6,
-    totalSentences: 5,
-    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.",
-    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings"],
+    count: 9,
+    totalSentences: 7,
+    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù. Hòumiàn nàxiē rén liáo de hěn kāixīn. Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ.",
+    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings", "fàng dào pánzi lǐ = put onto the plate"],
     words: [
       { pinyin: "wǎn", meaning: "bowl (measure word, e.g. yì wǎn miàn)", example: { pinyin: "Wǒ yào yì wǎn miàn.", english: "I want a bowl of noodles." } },
       { pinyin: "miàn", meaning: "noodles", example: { pinyin: "Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.", english: "I like noodles, but this is too much." } },
@@ -564,6 +564,9 @@ export const DAYS: StudyDay[] = [
       { pinyin: "chá", meaning: "tea", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
       { pinyin: "fèn", meaning: "order / portion (measure word, e.g. yí fèn jiǎozi)", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
       { pinyin: "cù", meaning: "vinegar", example: { pinyin: "Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù.", english: "On the table there's a bowl of noodles, a cup of tea, one order of dumplings, and also one thing that looks like vinegar." } },
+      { pinyin: "chúshī", meaning: "chef / cook", example: { pinyin: "Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ.", english: "This chef is putting the dumplings onto the plate." } },
+      { pinyin: "fàng", meaning: "to put / place (e.g. fàng dào pánzi lǐ)", example: { pinyin: "Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ.", english: "This chef is putting the dumplings onto the plate." } },
+      { pinyin: "pánzi", meaning: "plate", example: { pinyin: "Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ.", english: "This chef is putting the dumplings onto the plate." } },
     ],
   },
 ];
