@@ -553,10 +553,10 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-21",
-    count: 14,
-    totalSentences: 14,
-    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù. Hòumiàn nàxiē rén liáo de hěn kāixīn. Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ. Chúshī zài bǎ miàn fàng dào wǎn lǐ. Bǎ diànnǎo fàng dào zhuōzi shàng ba. Nǐ gěi wǒ cù ba. Movie theater lobby: Zhèli shì diànyǐngyuàn. Qiánmiàn de rén zài mǎi yí fèn bàomǐhuā. Wǒ xǐhuan bàomǐhuā, dànshì Měiguó de bàomǐhuā hěn guì.",
-    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings", "fàng dào pánzi lǐ = put onto the plate", "diànyǐngyuàn = movie theater", "dàshū = uncle", "gāngà = awkward", "qiánmiàn = in front", "yí fèn bàomǐhuā = one order of popcorn"],
+    count: 15,
+    totalSentences: 15,
+    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù. Hòumiàn nàxiē rén liáo de hěn kāixīn. Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ. Chúshī zài bǎ miàn fàng dào wǎn lǐ. Bǎ diànnǎo fàng dào zhuōzi shàng ba. Nǐ gěi wǒ cù ba. Movie theater lobby: Zhèli shì diànyǐngyuàn. Qiánmiàn de rén zài mǎi yí fèn bàomǐhuā. Wǒ xǐhuan bàomǐhuā, dànshì Měiguó de bàomǐhuā hěn guì. Yì tǒng yào shí kuài qián.",
+    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings", "fàng dào pánzi lǐ = put onto the plate", "diànyǐngyuàn = movie theater", "dàshū = uncle", "gāngà = awkward", "qiánmiàn = in front", "yí fèn bàomǐhuā = one order of popcorn", "yì tǒng bàomǐhuā = one bucket of popcorn"],
     words: [
       { pinyin: "wǎn", meaning: "bowl (measure word, e.g. yì wǎn miàn)", example: { pinyin: "Wǒ yào yì wǎn miàn.", english: "I want a bowl of noodles." } },
       { pinyin: "miàn", meaning: "noodles", example: { pinyin: "Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.", english: "I like noodles, but this is too much." } },
@@ -572,6 +572,7 @@ export const DAYS: StudyDay[] = [
       { pinyin: "gāngà", meaning: "awkward / uncomfortable", example: { pinyin: "Wǒ juéde yǒudiǎn gāngà.", english: "I feel a bit awkward." } },
       { pinyin: "qiánmiàn", meaning: "in front (of)", example: { pinyin: "Qiánmiàn de rén zài mǎi yí fèn bàomǐhuā.", english: "The person in front is buying an order of popcorn." } },
       { pinyin: "bàomǐhuā", meaning: "popcorn", example: { pinyin: "Wǒ xǐhuan bàomǐhuā, dànshì Měiguó de bàomǐhuā hěn guì.", english: "I like popcorn, but American popcorn is very expensive." } },
+      { pinyin: "tǒng", meaning: "bucket / tub (measure word, e.g. yì tǒng bàomǐhuā)", example: { pinyin: "Yì tǒng yào shí kuài qián.", english: "One bucket costs ten dollars." } },
     ],
   },
 ];
