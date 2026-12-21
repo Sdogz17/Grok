@@ -551,4 +551,15 @@ export const DAYS: StudyDay[] = [
       { pinyin: "diǎn", meaning: "to order (food/drinks)", example: { pinyin: "Wǒ xiǎng diǎn yí fèn jiǎozi.", english: "I'd like to order one order of dumplings." } },
     ],
   },
+  {
+    date: "2026-12-21",
+    count: 2,
+    totalSentences: 3,
+    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.",
+    grammar: ["yì wǎn miàn = a bowl of noodles"],
+    words: [
+      { pinyin: "wǎn", meaning: "bowl (measure word, e.g. yì wǎn miàn)", example: { pinyin: "Wǒ yào yì wǎn miàn.", english: "I want a bowl of noodles." } },
+      { pinyin: "miàn", meaning: "noodles", example: { pinyin: "Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.", english: "I like noodles, but this is too much." } },
+    ],
+  },
 ];
