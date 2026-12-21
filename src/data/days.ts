@@ -553,10 +553,10 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-21",
-    count: 19,
-    totalSentences: 19,
-    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù. Hòumiàn nàxiē rén liáo de hěn kāixīn. Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ. Chúshī zài bǎ miàn fàng dào wǎn lǐ. Bǎ diànnǎo fàng dào zhuōzi shàng ba. Nǐ gěi wǒ cù ba. Movie theater lobby: Zhèli shì diànyǐngyuàn. Qiánmiàn de rén zài mǎi yí fèn bàomǐhuā. Wǒ xǐhuan bàomǐhuā, dànshì Měiguó de bàomǐhuā hěn guì. Yì tǒng yào shí kuài qián. Yì bēi bīngshuǐ yào jiǔ kuài ma? Zhège dàshū zài yòng shǒujī. Tā kěnéng zài gěi jiārén fā xiāoxi.",
-    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings", "fàng dào pánzi lǐ = put onto the plate", "diànyǐngyuàn = movie theater", "dàshū = uncle", "gāngà = awkward", "qiánmiàn = in front", "yí fèn bàomǐhuā = one order of popcorn", "yì tǒng bàomǐhuā = one bucket of popcorn", "bīngshuǐ = iced water", "jiǔ kuài = nine dollars", "fā xiāoxi = to text"],
+    count: 20,
+    totalSentences: 20,
+    summary: "Restaurant ordering roleplay: Wǒ yào yì bēi píngguǒzhī. Wǒ bú yào miàn le. Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le. Zhège fúwùyuán yě hěn kāixīn, tā zài xiào. Zhuōzi shàng yǒu yì wǎn miàn, yì bēi chá, yí fèn jiǎozi, háiyǒu yí ge dōngxi, kàn qǐlái xiàng cù. Hòumiàn nàxiē rén liáo de hěn kāixīn. Zhège chúshī zài bǎ jiǎozi fàng dào pánzi lǐ. Chúshī zài bǎ miàn fàng dào wǎn lǐ. Bǎ diànnǎo fàng dào zhuōzi shàng ba. Nǐ gěi wǒ cù ba. Movie theater lobby: Zhèli shì diànyǐngyuàn. Qiánmiàn de rén zài mǎi yí fèn bàomǐhuā. Wǒ xǐhuan bàomǐhuā, dànshì Měiguó de bàomǐhuā hěn guì. Yì tǒng yào shí kuài qián. Yì bēi bīngshuǐ yào jiǔ kuài ma? Zhège dàshū zài yòng shǒujī. Tā kěnéng zài gěi jiārén fā xiāoxi. Zuǒbiān de rén zài shuìjiào.",
+    grammar: ["yì wǎn miàn = a bowl of noodles", "zhuōzi shàng = on the table", "yí fèn jiǎozi = one order of dumplings", "fàng dào pánzi lǐ = put onto the plate", "diànyǐngyuàn = movie theater", "dàshū = uncle", "gāngà = awkward", "qiánmiàn = in front", "yí fèn bàomǐhuā = one order of popcorn", "yì tǒng bàomǐhuā = one bucket of popcorn", "bīngshuǐ = iced water", "jiǔ kuài = nine dollars", "fā xiāoxi = to text", "zuǒbiān = left, on the left"],
     words: [
       { pinyin: "wǎn", meaning: "bowl (measure word, e.g. yì wǎn miàn)", example: { pinyin: "Wǒ yào yì wǎn miàn.", english: "I want a bowl of noodles." } },
       { pinyin: "miàn", meaning: "noodles", example: { pinyin: "Wǒ xǐhuan miàn, dànshì zhèyàng tài duō le.", english: "I like noodles, but this is too much." } },
@@ -577,6 +577,7 @@ export const DAYS: StudyDay[] = [
       { pinyin: "kuài", meaning: "dollar / buck (casual currency unit, e.g. jiǔ kuài)", example: { pinyin: "Yì bēi bīngshuǐ yào jiǔ kuài ma?", english: "Does a glass of iced water cost nine dollars?" } },
       { pinyin: "jiārén", meaning: "family / family members", example: { pinyin: "Tā kěnéng zài gěi jiārén fā xiāoxi.", english: "He might be texting his family." } },
       { pinyin: "fā xiāoxi", meaning: "to text / send a message", example: { pinyin: "Tā kěnéng zài gěi jiārén fā xiāoxi.", english: "He might be texting his family." } },
+      { pinyin: "zuǒbiān", meaning: "left / on the left", example: { pinyin: "Zuǒbiān de rén zài shuìjiào.", english: "The person on the left is sleeping." } },
     ],
   },
 ];
