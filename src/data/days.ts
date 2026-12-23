@@ -630,12 +630,13 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-22",
-    count: 1,
-    totalSentences: 4,
-    summary: "Learned jiǎ de (fake). Four sentences built that day.",
-    grammar: ["jiǎ de = fake"],
+    count: 2,
+    totalSentences: 7,
+    summary: "Learned jiǎ de (fake) and zháomí (obsessed / fascinated). Seven sentences built that day.",
+    grammar: ["jiǎ de = fake", "zháomí = obsessed / fascinated"],
     words: [
       { pinyin: "jiǎ de", meaning: "fake" },
+      { pinyin: "zháomí", meaning: "obsessed / fascinated" },
     ],
   },
 ];
