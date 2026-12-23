@@ -630,15 +630,16 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-22",
-    count: 4,
-    totalSentences: 8,
-    summary: "Learned jiǎ de (fake), zháomí (obsessed / fascinated), wǔfàn (lunch), and lái bu jí (not enough time / can't make it in time). Eight sentences built that day.",
-    grammar: ["jiǎ de = fake", "zháomí = obsessed / fascinated", "wǔfàn = lunch", "lái bu jí = not enough time / can't make it in time"],
+    count: 5,
+    totalSentences: 9,
+    summary: "Learned jiǎ de (fake), zháomí (obsessed / fascinated), wǔfàn (lunch), lái bu jí (not enough time / can't make it in time), and dìfang (place). Nine sentences built that day.",
+    grammar: ["jiǎ de = fake", "zháomí = obsessed / fascinated", "wǔfàn = lunch", "lái bu jí = not enough time / can't make it in time", "dìfang = place"],
     words: [
       { pinyin: "jiǎ de", meaning: "fake" },
       { pinyin: "zháomí", meaning: "obsessed / fascinated" },
       { pinyin: "wǔfàn", meaning: "lunch" },
       { pinyin: "lái bu jí", meaning: "not enough time / can't make it in time" },
+      { pinyin: "dìfang", meaning: "place" },
     ],
   },
 ];
