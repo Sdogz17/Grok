@@ -628,4 +628,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "duōshao", meaning: "how many / how much", example: { pinyin: "Nǐ de gōngsī yǒu duōshao rén?", english: "How many people are at your company?" } },
     ],
   },
+  {
+    date: "2026-12-22",
+    count: 1,
+    totalSentences: 4,
+    summary: "Learned jiǎ de (fake). Four sentences built that day.",
+    grammar: ["jiǎ de = fake"],
+    words: [
+      { pinyin: "jiǎ de", meaning: "fake" },
+    ],
+  },
 ];
