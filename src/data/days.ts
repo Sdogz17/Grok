@@ -644,8 +644,8 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-23",
-    count: 20,
-    totalSentences: 22,
+    count: 22,
+    totalSentences: 23,
     summary: "Picture-description practice with longer sentences. Learned kǎpiàn (card), then reused dài, yǎnjìng, and zhāng while describing the office picture. He then asked whether the man was taking a photo or recording a video: Tā zài pāi zhào háishi zài lù shìpín? Wǒ juéde tā zài pāi zhào.",
     grammar: ["dài yǎnjìng = wear glasses (dài for glasses and hats; chuān for clothes)", "yì zhāng kǎpiàn = a card (zhāng for flat things)", "zài + verb = is doing it now"],
     words: [
@@ -669,6 +669,8 @@ export const DAYS: StudyDay[] = [
       { pinyin: "kèběn", meaning: "textbook" },
       { pinyin: "lǐmiàn", meaning: "inside" },
       { pinyin: "shū", meaning: "book / books" },
+      { pinyin: "shàng", meaning: "on" },
+      { pinyin: "běn", meaning: "measure word for books" },
     ],
   },
 ];
