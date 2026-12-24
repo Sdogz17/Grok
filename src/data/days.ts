@@ -642,4 +642,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "dìfang", meaning: "place" },
     ],
   },
+  {
+    date: "2026-12-23",
+    count: 1,
+    totalSentences: 2,
+    summary: "Picture-description practice with longer sentences. Tried 'The man wearing glasses is holding a card', then reused kǎpiàn in Kǎpiàn shàng yǒu tú. (There's a picture on the card.), learning kǎpiàn (card).",
+    grammar: ["dài yǎnjìng = wear glasses (dài for glasses and hats; chuān for clothes)", "yì zhāng kǎpiàn = a card (zhāng for flat things)"],
+    words: [
+      { pinyin: "kǎpiàn", meaning: "card" },
+    ],
+  },
 ];
