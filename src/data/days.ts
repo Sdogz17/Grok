@@ -677,8 +677,8 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-24",
-    count: 32,
-    totalSentences: 7,
+    count: 36,
+    totalSentences: 9,
     summary: "Learned Niǔyuē, gāozhōng, dǎ, tī zúqiú, shìjièbēi, xuéxiào, jiāo, shēngwù, xìnxī, xīnlǐxué, xīnlǐ yīshēng, yīshēng, dāng, chóngfù, yīxué, gǔpiào jiāoyìyuán, xīnlǐ, qùnián, zuìhòu yì nián, jīngyíng, gǎnjī, niánqīng, lǎo, bā, yǒu huólì, jīnnián, jīròu, wǎngshàng, and lǎoshī.",
     grammar: [],
     words: [
@@ -714,6 +714,10 @@ export const DAYS: StudyDay[] = [
       { pinyin: "shēngchéng", meaning: "to generate / to produce" },
       { pinyin: "jīhuì", meaning: "opportunity / chance" },
       { pinyin: "mìmì", meaning: "secret" },
+      { pinyin: "máobǐ", meaning: "calligraphy brush" },
+      { pinyin: "qiānbǐ", meaning: "pencil" },
+      { pinyin: "zuòchéng", meaning: "to make into / to get done" },
+      { pinyin: "jīngcháng", meaning: "often" },
     ],
   },
 ];
