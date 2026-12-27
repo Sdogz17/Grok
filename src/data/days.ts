@@ -741,7 +741,7 @@ export const DAYS: StudyDay[] = [
   {
     date: "2026-12-27",
     count: 6,
-    totalSentences: 15,
+    totalSentences: 19,
     summary: "Added xiǎoshíhou, lǚxíng, lǚyóu, chūchāi, jìyì, and xiǎng qǐlái as learned.",
     grammar: [],
     words: [
