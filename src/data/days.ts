@@ -740,15 +740,17 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-27",
-    count: 4,
-    totalSentences: 12,
-    summary: "Added xiǎoshíhou, lǚxíng, lǚyóu, and chūchāi as learned.",
+    count: 6,
+    totalSentences: 15,
+    summary: "Added xiǎoshíhou, lǚxíng, lǚyóu, chūchāi, jìyì, and xiǎng qǐlái as learned.",
     grammar: [],
     words: [
       { pinyin: "xiǎoshíhou", meaning: "childhood / when I was little" },
       { pinyin: "lǚxíng", meaning: "travel" },
       { pinyin: "lǚyóu", meaning: "vacation / tourism" },
       { pinyin: "chūchāi", meaning: "business trip / travel for work" },
+      { pinyin: "jìyì", meaning: "memory" },
+      { pinyin: "xiǎng qǐlái", meaning: "recall / remember something that comes back" },
     ],
   },
 ];
