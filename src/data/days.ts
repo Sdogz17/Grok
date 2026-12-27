@@ -738,4 +738,14 @@ export const DAYS: StudyDay[] = [
       { pinyin: "qíngkuàng", meaning: "situation" },
     ],
   },
+  {
+    date: "2026-12-27",
+    count: 1,
+    totalSentences: 2,
+    summary: "Added xiǎoshíhou as learned.",
+    grammar: [],
+    words: [
+      { pinyin: "xiǎoshíhou", meaning: "childhood / when I was little" },
+    ],
+  },
 ];
