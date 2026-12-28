@@ -11,12 +11,15 @@
  * totalSentences
  *          Optional. Every Mandarin sentence built that day, roleplay
  *          included. Separate from count.
+ * sentences
+ *          Optional. Recorded Mandarin sentences for that day, with English.
  *
  * GOAL is the daily target. A day at or above it is green. A day from 1 up to
  * the target is ochre. A missing day is empty.
  */
 export type Example = { pinyin: string; english: string };
 export type Word = { pinyin: string; meaning: string; example?: Example };
+export type Sentence = { pinyin: string; en: string };
 export type StudyDay = {
   date: string;
   count: number;
@@ -24,6 +27,7 @@ export type StudyDay = {
   grammar: string[];
   words: Word[];
   totalSentences?: number;
+  sentences?: Sentence[];
 };
 
 export const GOAL = 10;
@@ -741,7 +745,7 @@ export const DAYS: StudyDay[] = [
   {
     date: "2026-12-27",
     count: 52,
-    totalSentences: 39,
+    totalSentences: 41,
     summary: "Added xiǎoshíhou, lǚxíng, lǚyóu, chūchāi, jìyì, xiǎng qǐlái, xué yī, jīngshénkē yīshēng, shàngkè, jìnéng, zhǐ shèng, yòng, and guānzhù as learned. Class words were added: Shèngdàn jié, shí'èr yuè èrshíwǔ hào, shí'èr yuè èrshíqī hào, guò Shèngdàn jié, wénhuà, zōngjiào, Yìndùjiào, xìn, Fójiào, xīnzàng, Jīdūjiào, Yìndùjiàotú, háizi, mèimei, nánguò, zǔguó, èr yuè, liǎng ge yuè, róngyì, Yīngyǔ, hàixiū, jīngshénkē, bìngrén, yīyuàn, yìqiān měiyuán, kàn bìng, duǎn, yīliáo xìtǒng, dàxué, miǎnfèi, fāyīn, shēngdiào, mànmàn, liúxíng, fěnsī, yǎnchànghuì, and shèqū.",
     grammar: [],
     words: [
@@ -797,6 +801,10 @@ export const DAYS: StudyDay[] = [
       { pinyin: "shèqū", meaning: "community" },
       { pinyin: "chànggē", meaning: "to sing / sing a song" },
       { pinyin: "gē", meaning: "song" },
+    ],
+    sentences: [
+      { pinyin: "Nǐ yào mǎi jǐ ge píngguǒ?", en: "How many apples are you going to buy?" },
+      { pinyin: "Wǒ huì mǎi liǎng ge píngguǒ.", en: "I'll buy two apples." },
     ],
   },
 ];
