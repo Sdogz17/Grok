@@ -740,7 +740,7 @@ export const DAYS: StudyDay[] = [
   },
   {
     date: "2026-12-27",
-    count: 50,
+    count: 52,
     totalSentences: 39,
     summary: "Added xiǎoshíhou, lǚxíng, lǚyóu, chūchāi, jìyì, xiǎng qǐlái, xué yī, jīngshénkē yīshēng, shàngkè, jìnéng, zhǐ shèng, yòng, and guānzhù as learned. Class words were added: Shèngdàn jié, shí'èr yuè èrshíwǔ hào, shí'èr yuè èrshíqī hào, guò Shèngdàn jié, wénhuà, zōngjiào, Yìndùjiào, xìn, Fójiào, xīnzàng, Jīdūjiào, Yìndùjiàotú, háizi, mèimei, nánguò, zǔguó, èr yuè, liǎng ge yuè, róngyì, Yīngyǔ, hàixiū, jīngshénkē, bìngrén, yīyuàn, yìqiān měiyuán, kàn bìng, duǎn, yīliáo xìtǒng, dàxué, miǎnfèi, fāyīn, shēngdiào, mànmàn, liúxíng, fěnsī, yǎnchànghuì, and shèqū.",
     grammar: [],
@@ -795,6 +795,8 @@ export const DAYS: StudyDay[] = [
       { pinyin: "fěnsī", meaning: "fan (of a singer or star)" },
       { pinyin: "yǎnchànghuì", meaning: "concert" },
       { pinyin: "shèqū", meaning: "community" },
+      { pinyin: "chànggē", meaning: "to sing / sing a song" },
+      { pinyin: "gē", meaning: "song" },
     ],
   },
 ];
